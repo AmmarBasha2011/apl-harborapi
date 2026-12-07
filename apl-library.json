@@ -1,0 +1,20 @@
+{
+  "name": "harborapi",
+  "package": "harborapi",
+  "version": "1.0.0",
+  "title": "مكتبة harborapi — مكتبة harborapi للغة APL للغة APL",
+  "description": "مكتبة harborapi للغة APL. كلمات عربية للغة APL تلف حزمة harborapi.",
+  "entry": "harborapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "harborapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "harborapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-harborapi"
+}
