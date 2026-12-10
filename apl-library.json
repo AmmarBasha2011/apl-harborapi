@@ -3,7 +3,7 @@
  "package": "harborapi",
  "version": "1.0.0",
  "title": "مكتبة harborapi للغة APL",
- "description": "مكتبة harborapi للغة APL. كلمات عربية للغة APL تلف حزمة harborapi.",
+ "description": "إدارة سجل حاويات Harbor بأسماء عربية: عميل غير متزامن وإعادة المحاولة.",
  "entry": "harborapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
